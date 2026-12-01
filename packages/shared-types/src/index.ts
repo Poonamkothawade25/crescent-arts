@@ -2,7 +2,7 @@ export interface Category {
   id: number;
   name: string;
   slug: string;
-  parentId?: number;
+  parentId: number | null;
 }
 
 export interface Product {
