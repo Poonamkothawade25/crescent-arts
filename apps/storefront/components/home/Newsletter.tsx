@@ -1,0 +1,1 @@
+export default function Newsletter(){return <section id="newsletter" className="newsletter"><h2>Stay in the loop</h2><p>New collections and studio updates are coming soon.</p><p className="muted">Newsletter sign-up will be available when the storefront launches.</p></section>}

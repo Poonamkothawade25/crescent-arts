@@ -1,0 +1,53 @@
+﻿# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build output
+.next/
+out/
+dist/
+build/
+
+# Turborepo
+.turbo/
+
+# Cache
+.cache/
+.vite/
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Deployment
+.vercel/
+.wrangler/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Certificates and keys
+*.pem
+*.key
+
+# Temporary files
+*.tmp
+*.temp
+
+# Applications excluded for now
+/apps/admin/
+/apps/backend/

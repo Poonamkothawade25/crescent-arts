@@ -1,0 +1,2 @@
+import Image from 'next/image';
+export default function BrandStory(){return <section id="story" className="story"><div><span className="eyebrow">OUR INSPIRATION</span><h2>The Crescent Arts story</h2><p>Inspired by the fleeting beauty of flowers, Crescent Arts brings botanical details into everyday accessories. A celebration of nature, creativity and the charm of handmade art.</p></div><Image src="/images/brand/logo.jpg" alt="Crescent Arts crescent logo" width={280} height={280}/></section>}

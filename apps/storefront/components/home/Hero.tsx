@@ -1,0 +1,3 @@
+import Image from 'next/image';
+import {ArrowRight} from 'lucide-react';
+export default function Hero(){return <section id="home" className="hero"><div className="hero-copy"><span className="eyebrow">BOTANICAL JEWELLERY</span><h1>Nature,<br/>preserved in art.</h1><p>Delicate blooms and little moments of nature, transformed into wearable art.</p><a className="button" href="#collections">Explore collections <ArrowRight size={18}/></a></div><div className="hero-image"><Image src="/images/hero/earrings.jpg" alt="Floral earrings arranged on a natural wood slice" fill priority sizes="(max-width: 760px) 100vw, 50vw"/></div></section>}
