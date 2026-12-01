@@ -1,3 +1,50 @@
-import Image from 'next/image';
-import {ArrowRight} from 'lucide-react';
-export default function Hero(){return <section id="home" className="hero"><div className="hero-copy"><span className="eyebrow">BOTANICAL JEWELLERY</span><h1>Nature,<br/>preserved in art.</h1><p>Delicate blooms and little moments of nature, transformed into wearable art.</p><a className="button" href="#collections">Explore collections <ArrowRight size={18}/></a></div><div className="hero-image"><Image src="/images/hero/earrings.jpg" alt="Floral earrings arranged on a natural wood slice" fill priority sizes="(max-width: 760px) 100vw, 50vw"/></div></section>}
+import Image from "next/image";
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
+
+export default function Hero() {
+  return (
+    <section className="editorial-hero">
+      <div className="editorial-hero-copy">
+        <span className="eyebrow">
+          HANDCRAFTED · INSPIRED BY NATURE
+        </span>
+
+        <h1>
+          Little things.
+          <br />
+          <em>A little magic.</em>
+        </h1>
+
+        <p>
+          Handcrafted jewellery, art and keepsakes inspired
+          by nature, little moments and everything beautiful
+          in between.
+        </p>
+
+        <Link href="#jewellery" className="button">
+          Explore our creations
+          <ArrowUpRight size={18} />
+        </Link>
+
+        <span className="hero-note">
+          Thoughtfully made. Beautifully unique.
+        </span>
+      </div>
+
+      <div className="editorial-hero-visual">
+        <Image
+          src="/images/editorial/crescent-sky.jpg"
+          alt="Handcrafted iridescent crescent with preserved flowers against a blue sky"
+          fill
+          priority
+          sizes="(max-width: 760px) 100vw, 50vw"
+        />
+
+        <div className="hero-image-caption">
+          A little piece of the sky.
+        </div>
+      </div>
+    </section>
+  );
+}
